@@ -181,7 +181,7 @@ const ObjectDetectionCamera = (props: {
       </div>
       <div className="flex flex-col items-center justify-center">
         <div className="flex flex-row flex-wrap items-center justify-center gap-1 m-5">
-          <div className="flex items-stretch items-center justify-center gap-1">
+          <div className="flex items-center justify-center gap-1">
             <button
               onClick={async () => {
                 const startTime = Date.now();
@@ -210,7 +210,7 @@ const ObjectDetectionCamera = (props: {
               Live Detection
             </button>
           </div>
-          <div className="flex items-stretch items-center justify-center gap-1">
+          <div className="flex items-center justify-center gap-1">
             <button
               onClick={() => {
                 reset();
